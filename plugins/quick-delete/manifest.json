@@ -1,0 +1,20 @@
+{
+	"format": 1,
+	"id": "com.purpleeyez.quickdelete",
+	"name": "Quick Delete",
+	"description": "Removes the confirmation prompt when deleting a message or an embed.",
+	"author": "Purple_Ξye™ <646535537334812682> (https://purple-eyez.github.io/RevengePlugins/ \"Plugin page\")",
+	"contributors": ["The Sun <406028027768733696>"],
+	"version": "1.0.0",
+	"dependencies": {
+		"valenced.api": {
+			"version": ">=1 <2"
+		},
+		"discord": {
+			"version": "*"
+		}
+	},
+	"dist": {
+		"script": "index.js"
+	}
+}
